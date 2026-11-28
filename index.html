@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Список для чтения</h1>
+
+    <div id="warning" class="warning" role="alert" hidden></div>
+
+    <form id="add-form" class="add-form" autocomplete="off">
+      <input id="title-input" type="text" placeholder="Название книги..." maxlength="200">
+      <button type="submit">Добавить</button>
+    </form>
+    <p id="input-error" class="input-error" hidden>Введите название — пустая запись не добавляется.</p>
+
+    <div class="filters" role="group" aria-label="Фильтры">
+      <button class="filter-btn" type="button" data-filter="all">Все</button>
+      <button class="filter-btn" type="button" data-filter="toRead">К прочтению</button>
+      <button class="filter-btn" type="button" data-filter="read">Прочитано</button>
+    </div>
+
+    <p id="empty-message" class="empty" hidden>Записей нет.</p>
+
+    <ul id="list" class="list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
